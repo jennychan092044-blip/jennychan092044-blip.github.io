@@ -105,4 +105,30 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://beehappytech.com/blog.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://beehappytech.com/blog/portable-camp-shower-buying-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/hero/hero-smart-shower.png</image:loc>
+      <image:title>Portable camp shower buying guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://beehappytech.com/blog/portable-outdoor-shower-trends-2027.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-2405cs-smart-shower-02.png</image:loc>
+      <image:title>2027 portable outdoor shower trends</image:title>
+    </image:image>
+  </url>
 </urlset>
