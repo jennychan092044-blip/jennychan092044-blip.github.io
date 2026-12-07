@@ -1,4 +1,24 @@
+# BeeHappy Technology robots.txt
+# https://beehappytech.com
+
 User-agent: *
 Allow: /
 
-Sitemap: https://www.beehappytech.com/sitemap.xml
+# 允许所有主流搜索引擎爬虫
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+# 站点地图
+Sitemap: https://beehappytech.com/sitemap.xml
+
+# 主机名
+Host: beehappytech.com

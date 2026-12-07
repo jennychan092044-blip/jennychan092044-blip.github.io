@@ -1,38 +1,107 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://www.beehappytech.com/</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://beehappytech.com/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/hero/hero-smart-shower.png</image:loc>
+      <image:title>BeeHappy smart outdoor shower with temperature display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/hero/hero-application.png</image:loc>
+      <image:title>Portable shower used outdoors</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://www.beehappytech.com/products.html</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://beehappytech.com/products.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-2405cs-smart-shower-02.png</image:loc>
+      <image:title>BHT-2405CS Smart Outdoor Shower</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-2301-camp-shower-01.jpg</image:loc>
+      <image:title>BHT-2301 Camp Shower with Battery Pack</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-2402-usb-shower-01.jpg</image:loc>
+      <image:title>BHT-2402 Portable USB Shower</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-ap01-air-pump-01.jpg</image:loc>
+      <image:title>BHT-AP01 Portable Air Pump 3-in-1</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-ap02-pump-main.jpg</image:loc>
+      <image:title>BHT-AP02 2-in-1 Air Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-2403-foldable-bidet.png</image:loc>
+      <image:title>BHT-2403 Foldable Electric Bidet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-2406-mini-bidet-white.jpg</image:loc>
+      <image:title>BHT-2406 Mini Portable Bidet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-2501-bidet-main.jpg</image:loc>
+      <image:title>BHT-2501 Portable Travel Bidet</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-2606-washer-main.jpg</image:loc>
+      <image:title>BHT-2606 Personal Care Washer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-077-water-pump-01.jpg</image:loc>
+      <image:title>BHT-077 Electric Water Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-wp02-waterpump-main.jpg</image:loc>
+      <image:title>BHT-WP02 Fishing Water Pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-gt13-mini-fan-hero.jpg</image:loc>
+      <image:title>BHT-GT13 USB Handheld Mini Fan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-gt16-mini-fan-spec.png</image:loc>
+      <image:title>BHT-GT16 USB Handheld Fan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-m319-fan-01.png</image:loc>
+      <image:title>BHT-M319 Handheld Foldable Cooling Fan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-vs01-sealer-beige.jpg</image:loc>
+      <image:title>BHT-VS01 Mason Jar Vacuum Sealer</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://www.beehappytech.com/team.html</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://beehappytech.com/team.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.beehappytech.com/about.html</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://beehappytech.com/about.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.beehappytech.com/album.html</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://beehappytech.com/album.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.beehappytech.com/contact.html</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://beehappytech.com/contact.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
