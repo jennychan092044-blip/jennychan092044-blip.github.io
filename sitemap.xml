@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>https://beehappytech.com/blog.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -149,6 +149,26 @@
     <image:image>
       <image:loc>https://beehappytech.com/images/products/bht-2501-bidet-main.jpg</image:loc>
       <image:title>2027 portable bidet sprayer trends</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://beehappytech.com/blog/portable-electric-water-pump-buying-guide.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-077-water-pump-01.jpg</image:loc>
+      <image:title>Electric water pump buying guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://beehappytech.com/blog/usb-handheld-fan-trends-2027.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-m319-fan-01.png</image:loc>
+      <image:title>2027 USB handheld fan trends</image:title>
     </image:image>
   </url>
 </urlset>
