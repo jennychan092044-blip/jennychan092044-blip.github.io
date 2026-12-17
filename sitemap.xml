@@ -103,7 +103,7 @@
   </url>
   <url>
     <loc>https://beehappytech.com/blog.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -165,6 +165,26 @@
     <image:image>
       <image:loc>https://beehappytech.com/images/products/bht-m319-fan-01.png</image:loc>
       <image:title>2027 USB handheld fan trends</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://beehappytech.com/blog/mason-jar-vacuum-sealer-buying-guide.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-vs01-sealer-beige.jpg</image:loc>
+      <image:title>Mason jar vacuum sealer buying guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://beehappytech.com/blog/vacuum-sealing-food-storage-trends-2027.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://beehappytech.com/images/products/bht-vs01-lifestyle.jpg</image:loc>
+      <image:title>2027 vacuum sealing and food storage trends</image:title>
     </image:image>
   </url>
 </urlset>
